@@ -17,7 +17,7 @@ The resources have been organised as:
 + Talks and Videos   
 
 If you would like to make a contribution, I would be glad to include it. Please
-file an issue, submit a PR or email me on [deanmarchiori@gmail.com](mailto:deanmarchiori@gmail.com)  
+file an issueor submit a PR. 
 
 ----  
 
