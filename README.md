@@ -26,7 +26,7 @@ file an issue, submit a PR or email me on [deanmarchiori@gmail.com](mailto:deanm
 
 Package | About | Available on  
 -------|---------|--------------  
-[drake](https://docs.ropensci.org/drake/) | An R-focused pipeline toolkit for reproducibility and high-performance computing | CRAN  
+[targets](https://github.com/ropensci/targets) | The targets package is a Make-like pipeline tool for statistics and data science in R.  | CRAN  
 [ProjectTemplate](http://projecttemplate.net/) | ProjectTemplate is a system for automating the thoughtless parts of a data analysis project | CRAN    
 [workflowr](https://jdblischak.github.io/workflowr/) | A Framework for Reproducible and Collaborative Data Science | CRAN   
 [rrtools](https://github.com/benmarwick/rrtools) |Tools for Writing Reproducible Research in R | Github  
@@ -35,7 +35,7 @@ Package | About | Available on
 [dflow](https://github.com/milesmcbain/dflow) | Automatically setup a drake project | Github    
 [represtools](https://pirategrunt.com/represtools/) | Basic utility functions to support reproducible research | CRAN 
 [starters](https://itsalocke.com/starters/) | R Package for initializing projects for various R activities | Github   
-[targets](https://docs.ropensci.org/targets/) | Function-oriented Make-like declarative workflows for R | Github  
+[CRAN Task View: Reproducible Research](https://cran.r-project.org/web/views/ReproducibleResearch.html) | CRAN Taskview  | CRAN  
 
 ----  
 
@@ -43,10 +43,12 @@ Package | About | Available on
 ## Books   
 
 Title | Authors | Year 
----- | ------ | ----- 
+---- | ------ | -----  
+[The {targets} R package user manual](https://books.ropensci.org/targets/) | Will Landau | 2025   
 [Agile Data Science with R - A workflow](https://edwinth.github.io/ADSwR/) | Edwin Thoen | 2020  
 [What They Forgot to Teach You About R](https://rstats.wtf/) | Jennifer Bryan, Jim Hester | 2020  
-[The Turing Way: A Handbook for Reproducible Data Science](https://the-turing-way.netlify.com/) | Becky Arnold, Louise Bowler, Sarah Gibson, Patricia Herterich, Rosie Higman, Kirstie Whitaker | 2019 
+[The Turing Way: A Handbook for Reproducible Data Science](https://the-turing-way.netlify.com/) | Becky Arnold, Louise Bowler, Sarah Gibson, Patricia Herterich, Rosie Higman, Kirstie Whitaker | 2019   
+[Data Science Workflows in R, An introduction to deploying production quality R code](https://datasciworkflows.netlify.app/) | Dean Marchiori | 2024   
 
 ----  
 
